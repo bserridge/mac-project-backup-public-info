@@ -14,7 +14,7 @@
     <p class="lead">A private utility that copies selected files from a Mac to its owner's Google Drive account.</p>
     <section aria-labelledby="purpose">
       <h2 id="purpose">What it does</h2>
-      <p>The utility uses rclone to upload new and changed project files to a dedicated backup folder. It retains earlier copies of changed files. Deleting a local file does not automatically delete its cloud backup.</p>
+      <p>The utility uses rclone to upload new and changed project files to a dedicated backup folder. It keeps previous versions for 90 days, then moves expired history folders to Drive Trash after a successful copy. Deleting a local file does not automatically delete its cloud backup.</p>
       <p>This is a personal tool operated by the GitHub account <a href="https://github.com/bserridge">bserridge</a>. It is not a public backup service and does not accept accounts or files from visitors.</p>
     </section>
     <section aria-labelledby="access">
